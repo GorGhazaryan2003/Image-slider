@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script defer src="app.js"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=Figtree:wght@300;400;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="page-wrap">
+        <header class="site-header">
+            <span class="logo">VISTA</span>
+            <nav>
+                <a href="#">Work</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero-text">
+                <p class="eyebrow">Selected works — 2025</p>
+                <h1>Moments<br /><em>worth keeping</em></h1>
+            </section>
+
+            <div class="slider-wrapper">
+                <div class="slider" id="slider">
+                    <div class="slide active" data-index="0">
+                        <div class="slide-img" style="background: linear-gradient(135deg, #f9c784 0%, #fc5c7d 100%);">
+                            <div class="slide-shape s1"></div>
+                            <div class="slide-shape s2"></div>
+                        </div>
+                        <div class="slide-caption">
+                            <span class="caption-num">01</span>
+                            <h2>Golden Hour</h2>
+                            <p>Light that dissolves into warmth</p>
+                        </div>
+                    </div>
+
+                    <div class="slide" data-index="1">
+                        <div class="slide-img" style="background: linear-gradient(135deg, #a8edea 0%, #5b86e5 100%);">
+                            <div class="slide-shape s3"></div>
+                            <div class="slide-shape s4"></div>
+                        </div>
+                        <div class="slide-caption">
+                            <span class="caption-num">02</span>
+                            <h2>Deep Current</h2>
+                            <p>Where the ocean meets the sky</p>
+                        </div>
+                    </div>
+
+                    <div class="slide" data-index="2">
+                        <div class="slide-img" style="background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);">
+                            <div class="slide-shape s5"></div>
+                            <div class="slide-shape s6"></div>
+                        </div>
+                        <div class="slide-caption">
+                            <span class="caption-num">03</span>
+                            <h2>New Leaf</h2>
+                            <p>Everything begins in green</p>
+                        </div>
+                    </div>
+
+                    <div class="slide" data-index="3">
+                        <div class="slide-img" style="background: linear-gradient(135deg, #e0c3fc 0%, #f093fb 100%);">
+                            <div class="slide-shape s7"></div>
+                            <div class="slide-shape s8"></div>
+                        </div>
+                        <div class="slide-caption">
+                            <span class="caption-num">04</span>
+                            <h2>Soft Haze</h2>
+                            <p>Gentle edges, quiet noise</p>
+                        </div>
+                    </div>
+
+                    <div class="slide" data-index="4">
+                        <div class="slide-img" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                            <div class="slide-shape s9"></div>
+                            <div class="slide-shape s10"></div>
+                        </div>
+                        <div class="slide-caption">
+                            <span class="caption-num">05</span>
+                            <h2>Amber Dusk</h2>
+                            <p>The last exhale of the day</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="nav-btn prev" id="prevBtn" aria-label="Previous">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                </button>
+                <button class="nav-btn next" id="nextBtn" aria-label="Next">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <polyline points="9 6 15 12 9 18" />
+                    </svg>
+                </button>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+
+            <div class="bottom-row">
+                <div class="dots" id="dots"></div>
+                <div class="autoplay-toggle">
+                    <button id="autoplayBtn" class="autoplay-btn active">
+                        <span class="play-icon">
+                            <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="6" y="4" width="4" height="16" />
+                                <rect x="14" y="4" width="4" height="16" />
+                            </svg>
+                        </span>
+                        <span id="autoplayLabel">Pause</span>
+                    </button>
+                    <span class="counter"><span id="currentSlide">1</span> / 5</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+
+</body>
+
+</html>
